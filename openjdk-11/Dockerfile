@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 # Build-time metadata as defined at http://label-schema.org
 
